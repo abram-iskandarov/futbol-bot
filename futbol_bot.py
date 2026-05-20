@@ -1,8 +1,8 @@
-[20.05.2026 15:36] Abram: import telebot
+import telebot
 import random
 import os
 
-TELEGRAM_TOKEN = "bu yerga futbol bot tokeningizni yozing"
+TELEGRAM_TOKEN = "8259448261:AAEsPCT51CuMh6Rw77_8etMnjLQdHTbtoH4"
 
 bot = telebot.TeleBot(TELEGRAM_TOKEN)
 
@@ -105,7 +105,7 @@ def sprint(message):
     game["minute"] += 15
     
     natija = random.randint(1, 10)
-[20.05.2026 15:36] Abram: if natija >= 4:
+    if natija >= 4:
         game["score1"] += 1
         bot.reply_to(message, f"🏃💨 SPRINT GOL! Tez hujum muvaffaqiyatli!\n\n{game['minute']}' | {game['player1']} {game['score1']} - {game['score2']} Bot 🤖", reply_markup=game_menu())
     else:
